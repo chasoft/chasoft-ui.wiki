@@ -1,1 +1,1 @@
-Chasoft Labs
+© Chasoft Labs - 2022
